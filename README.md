@@ -33,6 +33,13 @@
 The State Patrol Pursuit Timer is a lightweight, standalone Windows application developed specifically for FiveM law enforcement roleplay.
 
 The application provides a customizable, always-on-top overlay that allows officers to monitor the mandatory two-minute pursuit requirement without interrupting gameplay or switching applications.
+## Application Preview
+
+<p align="center">
+  <img src="preview-ready.png" width="220">
+  <img src="preview-active.png" width="220">
+  <img src="preview-complete.png" width="220">
+</p>
 
 ## Features
 
